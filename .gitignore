@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+tracker.db
+.flask_session/
+.venv/
+.env
